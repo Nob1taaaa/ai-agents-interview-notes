@@ -4,7 +4,7 @@
 
 [![PDF](https://img.shields.io/badge/Notebook-25%20pages-1F6FEB)](AI-Agents-Interview-Notebook.pdf) [![Interview Q%26A](https://img.shields.io/badge/Interview-48%20Q%26A-16877F)](AI-Agents-Interview-Notebook.pdf)
 
-**[Open the illustrated 25-page PDF](AI-Agents-Interview-Notebook.pdf)** · [Download PDF](https://raw.githubusercontent.com/Nob1taaaa/ai-agents-interview-notes/main/AI-Agents-Interview-Notebook.pdf)
+**[Open the illustrated 25-page PDF](AI-Agents-Interview-Notebook.pdf)** · [Download PDF](https://raw.githubusercontent.com/tashudev/ai-agents-interview-notes/main/AI-Agents-Interview-Notebook.pdf)
 
 Handwritten-style notes, color-coded architecture sketches, memorable examples, reference Python snippets, and interview answers.
 
@@ -35,6 +35,6 @@ flowchart LR
 - [Model Context Protocol](https://modelcontextprotocol.io/)
 - [NVIDIA NOCA](https://docs.nvidia.com/noca/docs/how-it-works/agent)
 
-The provider-dependent snippets are reference recipes, not production-tested code. For hands-on project selection, see the [AI Engineering Toolkit](https://github.com/Nob1taaaa/ai-engineering-toolkit).
+The provider-dependent snippets are reference recipes, not production-tested code. For hands-on project selection, see the [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit).
 
 Feedback and focused corrections are welcome. Original personal study notes by Harshit Shah.
